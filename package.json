@@ -1,0 +1,20 @@
+{
+  "name": "wos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "nodejs/dist/main.mjs",
+  "scripts": {
+    "build:nodejs": "tsup --config tsup.nodejs.config.mjs",
+    "prestart": "pnpm build:nodejs",
+    "start": "node nodejs/dist/main.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.19.0",
+  "devDependencies": {
+    "typescript": "latest",
+    "@types/node": "latest",
+    "tsup": "latest"
+  }
+}

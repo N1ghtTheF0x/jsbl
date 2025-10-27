@@ -1,0 +1,7 @@
+{
+    "include": ["source","../common"],
+    "extends": "../tsconfig.json",
+    "compilerOptions": {
+        "types": ["node"]
+    }
+}
